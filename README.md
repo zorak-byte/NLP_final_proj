@@ -1,4 +1,4 @@
-# Hawkish or Dovish? Classifying FOMC Monetary-Policy Stance
+# Classifying FOMC Monetary-Policy Stance
 
 46-924 NLP final project — Zora Kang, Siyun Wang, Jenny Guo.
 
